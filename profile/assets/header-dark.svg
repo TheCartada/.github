@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180" viewBox="0 0 840 180" role="img" aria-label="CARTADA — Sistemas e Tecnologia">
+  <rect x="0.5" y="0.5" width="839" height="179" rx="6" fill="#17191C" stroke="#2A2E35"/>
+
+  <!-- Subtle corner registration ticks -->
+  <path d="M18 28V18H28M812 18H822V28M18 152V162H28M812 162H822V152" fill="none" stroke="#343942" stroke-width="1"/>
+
+  <!-- Geometric 4-diamond mark -->
+  <g transform="translate(46 50)">
+    <path d="M40 3L57 20L40 37L23 20Z" fill="#F6F4EF"/>
+    <path d="M60 23L77 40L60 57L43 40Z" fill="#D9443A"/>
+    <path d="M40 43L57 60L40 77L23 60Z" fill="#F6F4EF"/>
+    <path d="M20 23L37 40L20 57L3 40Z" fill="#F6F4EF"/>
+  </g>
+
+  <!-- Vertical modular divider -->
+  <line x1="158" y1="42" x2="158" y2="138" stroke="#2A2E35" stroke-width="1"/>
+
+  <!-- Institutional typography -->
+  <text x="190" y="61" fill="#A3A8B0" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="2.8">SISTEMAS E TECNOLOGIA</text>
+  <text x="188" y="105" fill="#F6F4EF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="3.5">CARTADA</text>
+  <text x="190" y="135" fill="#C7C3BA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">A jogada certa, no momento certo.</text>
+
+  <!-- Index metadata -->
+  <text x="794" y="42" text-anchor="end" fill="#6F7682" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="1.8">ORG // BR</text>
+</svg>
